@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meme Generator</title>
+    <style>
+        body { font-family: Arial; text-align: center; background-color: #eeeeee; }
+        img { max-width: 800px; border: 2px solid black; }
+    </style>
+</head>
+<body>
+    <h1>Your meme</h1>
+    {% if in_docker %}
+    <p style="color: blue;"><b>This app is running in Docker container {{ container }}</b></p>
+    {% endif %}
+    <img src="/static/{{ meme }}">
+    <p><a href="/">Make another meme</a></p>
+</body>
+</html>
